@@ -1,5 +1,5 @@
 // PASS 헬스케어 프로토타입 서비스 워커 (network-first · 항상 최신 반영)
-const CACHE = 'pass-health-proto-v3';
+const CACHE = 'pass-health-proto-v4';
 const ASSETS = [
   './',
   './index.html',
